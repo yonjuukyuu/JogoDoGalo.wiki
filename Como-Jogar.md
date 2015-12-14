@@ -1,4 +1,4 @@
-# ###  Primeiro Passo Seleccione a Linha
+###  Primeiro Passo Seleccione a Linha
 https://gyazo.com/0d073b001bf9a91b2db6149c203f9dc4
 
 linha lesse da seguinte forma  :
